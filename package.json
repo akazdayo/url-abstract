@@ -10,7 +10,7 @@
 		"lint": "biome check --write src/"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^12.6.0",
+		"@astrojs/cloudflare": "^13.1.10",
 		"@tailwindcss/vite": "^4.1.11",
 		"astro": "^5.10.2",
 		"tailwindcss": "^4.1.11"
